@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.FishBot" parent="@android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">#0A0E17</item>
+        <item name="android:colorBackground">#0A0E17</item>
+        <item name="android:colorPrimary">#121826</item>
+        <item name="android:colorPrimaryDark">#0A0E17</item>
+        <item name="android:colorAccent">#22D3EE</item>
+        <item name="android:statusBarColor">#0A0E17</item>
+        <item name="android:navigationBarColor">#0A0E17</item>
+        <item name="android:textColorPrimary">#F1F5F9</item>
+        <item name="android:textColorSecondary">#94A3B8</item>
+        <item name="android:textColorHint">#64748B</item>
+    </style>
+</resources>

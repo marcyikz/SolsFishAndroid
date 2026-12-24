@@ -1,0 +1,22 @@
+# Local configuration & secrets
+local.properties
+
+# Built APKs / bundles
+*.apk
+*.ap_
+*.aab
+
+# Gradle & Kotlin caches
+.gradle/
+.kotlin/
+build/
+app/build/
+*/build/
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+Thumbs.db
